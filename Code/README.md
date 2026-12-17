@@ -71,3 +71,10 @@ Code/
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
 
+## Code tree
+
+```text
+Code/
+└── Arduino/
+```
+
