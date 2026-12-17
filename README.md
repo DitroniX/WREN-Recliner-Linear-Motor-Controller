@@ -1,13 +1,6 @@
 ## WREN 12S (Recliner Linear Motor Controller) SDK
 
-<!-- codex-root-tree -->
-## Firmware and code tree
-
-```text
-Code/
-└── Arduino/
-```
-<!-- /codex-root-tree -->
+[Firmware and examples](Code/) · [Project documentation](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller/)
 
 > [!IMPORTANT]
 > **[Go to the current WREN C5 project →](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation)**
