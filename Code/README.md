@@ -21,7 +21,8 @@ Read the chosen example’s README, configuration and source header before build
 ```text
 Code/
 └── Arduino/                         Standalone WREN sketches
-    └── (see the Arduino example folders above)
+    ├── WREN_12S_SDK_BringUp_V2.8/    WREN 12S SDK bring-up
+    └── WREN_12S_SDK_BringUp_V2.9/    WREN 12S SDK bring-up revision 2.9
 ```
 
 **WREN ESP8266 DC Linear Motor Controller**
