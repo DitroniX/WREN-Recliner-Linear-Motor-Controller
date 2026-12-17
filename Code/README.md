@@ -1,3 +1,9 @@
+# WREN ESP8266 DC Linear Motor Controller
+
+## Reference documents
+
+- [WREN project documentation](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller/)
+
 <!-- ditronix-code-index -->
 ## Example index
 
@@ -8,6 +14,7 @@ Read the chosen example’s README, configuration and source header before build
 | Example or folder | What it provides |
 | --- | --- |
 | [Arduino](Arduino/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
+| [PlatformIO](PlatformIO/) | PlatformIO projects with a platformio.ini for target board, libraries, upload and serial settings. |
 <!-- /ditronix-code-index -->
 
 **WREN ESP8266 DC Linear Motor Controller**
