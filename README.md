@@ -106,7 +106,12 @@ Dave Williams | G8PUO | DitroniX 1981-2024 | ditronix.net
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
-# Repository firmware tree
+<!-- codex-root-tree -->
+## Firmware and code tree
 
-See [`Code/README.md`](Code/README.md) for the complete firmware and example tree.
+```text
+Code/
+└── Arduino/
+```
+<!-- /codex-root-tree -->
 
