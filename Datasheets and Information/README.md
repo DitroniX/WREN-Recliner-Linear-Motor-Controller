@@ -1,5 +1,18 @@
 # WREN Linear Motor Controller datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+A schematic PDF is not currently available for these revisions.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 2.019P | Not Available | Not Available |
+| 2.03P | Not Available | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
@@ -25,8 +38,6 @@ Hardware reference files, component documents and design graphics available in t
 - [WREN 12S SDK 2.0 PCB Components (2.03P)](WREN%2012S%20SDK%202.0%20PCB%20Components%20%282.03P%29.png)
 - [WREN 12S SDK 2.0 PCB](WREN%2012S%20SDK%202.0%20PCB.jpg)
 - [WREN 12S SDK 2.0 Safety Logic](WREN%2012S%20SDK%202.0%20Safety%20Logic.jpg)
-- [WREN 12S SDK 2.0 Schematic (2.019P)](WREN%2012S%20SDK%202.0%20Schematic%20%282.019P%29.png)
-- [WREN 12S SDK 2.0 Schematic (2.03P)](WREN%2012S%20SDK%202.0%20Schematic%20%282.03P%29.jpg)
 - [WREN 12S SDK 2.03P Production Electrical Test](WREN%2012S%20SDK%202.03P%20Production%20Electrical%20Test.jpg)
 - [WREN 12S SDK Input and Outputs](WREN%2012S%20SDK%20Input%20and%20Outputs.PNG)
 - [WREN 12S SDK UART](WREN%2012S%20SDK%20UART.PNG)
@@ -42,9 +53,6 @@ Hardware reference files, component documents and design graphics available in t
 ------------
 
 This folder contains applicable datasheets and WREN design information.
-
-
-
 
 Further information can be found:
 
