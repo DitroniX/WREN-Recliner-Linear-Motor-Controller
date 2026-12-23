@@ -11,7 +11,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/wren-legacy/) · [Code docs](https://docs.ditronix.net/code/WREN-Recliner-Linear-Motor-Controller/) · [GitHub Wiki](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki)
+[Project overview](https://docs.ditronix.net/projects/wren-legacy/) · [Code docs](https://docs.ditronix.net/code/WREN-Recliner-Linear-Motor-Controller/) · [GitHub Wiki](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 DitroniX WREN, is an IoT Linear Motor Controller SDK.  It was initially designed to easily, and safely, retrofit (plug and play), to industry standard Electric Reclining Chairs, with continued use of existing push buttons (or remote hand controller), through isolated input and outputs, whilst also allowing simultaneous electrical control from Smart Home Automation.

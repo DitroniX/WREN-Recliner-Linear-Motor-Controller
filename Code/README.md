@@ -7,7 +7,7 @@ Use this folder to explore the code and firmware for **WREN Linear Motor Control
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/wren-legacy/) · [GitHub Wiki](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki)
+[Project overview](https://docs.ditronix.net/projects/wren-legacy/) · [GitHub Wiki](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 ## Reference documents
