@@ -1,5 +1,15 @@
 # WREN ESP8266 DC Linear Motor Controller
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **WREN Linear Motor Controller**. The available folders include `Arduino`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/wren-legacy/) · [GitHub Wiki](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki)
+<!-- /ditronix-guide-links -->
+
 ## Reference documents
 
 - [WREN project documentation](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller/)
@@ -40,7 +50,6 @@ This folder contains WREN Example Source Code.
   It is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 
 
-
 Further information can be found:
 
 - **Website** https://ditronix.net/
@@ -74,5 +83,3 @@ Electronics engineer, software developer, R&D support, RF engineering, product c
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
-
-
